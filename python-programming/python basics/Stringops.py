@@ -16,20 +16,20 @@
 # print(f"My name is{name} and my age is {age}")
 
 
-# join
-words =["hasnain" ,"Raza"]
-new_Sentence =" ".join(words)
-print(new_Sentence)
+# # join
+# words =["hasnain" ,"Raza"]
+# new_Sentence =" ".join(words)
+# print(new_Sentence)
 
 # split
 sentence ="No other game in India is as popular as cricket"
 print(sentence.split(" "))
 
-# replace
-str = "I love py"
-print(str.replace("py","java"))
+# # replace
+# str = "I love py"
+# print(str.replace("py","java"))
 
 
-#  stripe
-s ="     hello world.   "
-print(s.strip())
+# #  stripe
+# s ="     hello world.   "
+# print(s.strip())
